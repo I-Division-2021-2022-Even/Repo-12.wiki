@@ -18,7 +18,13 @@ Pugh chart
 | |Portability|-4|Size of this model is large because of use of analog systems.|
 | |Ease of use|3|Working manually requires greater work hence it is difficult to do.|
 |2|Efficient working|9|Involvement of electronic devices.|
-| |Cost|
+| |Cost|-8|Vice assistant used is very costly.|
+| |Portability|4|Requires a smaller area as the components used are compact.|
+| |Ease of use|6|Very easy to use since it requires less mechanical effort.|
+|3|Efficient working|9|Use of mobile phone which is more efficient.|
+| |Cost|-8|use of electronic devices which are costly.|
+| |Portability|8|Components used are smaller.|
+| |Ease of use|6|It is operated from mobile hence easy to use.|
 # 5.2 Selected design
 # 5.3 Product architecture
 # 5.4 Function clustering
