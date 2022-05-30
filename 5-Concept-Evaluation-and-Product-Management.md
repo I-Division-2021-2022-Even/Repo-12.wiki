@@ -6,7 +6,7 @@ Pugh chart
 |Portability|4|-|+|++|Datum|
 |Ease of use|3|+|++|++|Datum|
 |score+|-|37|27|23|0|
-|score-|-|4|-8|8|0|
+|score-|-|4|-7|8|0|
 |Total|-|33|19|15|0|
 
 
