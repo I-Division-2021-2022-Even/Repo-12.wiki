@@ -1,10 +1,11 @@
 Pugh chart
 |Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
 |---------|---------|--------|--------|--------|--------|
-|Efiicient working|9|--|+|+|Datum|
-|Cost|5|++|-|-|Datum|
-|Portability|4|-|+|++|Datum|
-|Ease of use|3|+|++|++|Datum|
+|Efficient working|9|-|-|+|Datum|
+|Cost|5|+|-|+|Datum|
+|Portability|4|0|+|--|Datum|
+|Ease of use|5|+|++|--|Datum|
+|Maintenance|3|-|+|-|Datum| 
 |score+|-|13|25|23|0|
 |score-|-|22|5|5|0|
 |Total|-|-9|20|18|0|
@@ -13,13 +14,13 @@ Pugh chart
 # 5.1 Justification for score given
 |Design Number|Objective|Score Given|Justification|
 |-------------|---------|-----------|-------------|
-|1|Efficient working|18|Requires greater maintenance.|
-| |Cost|16|In this design there is less use of electronic devices which are costly.|
+|1|Efficient working|-18|Requires greater maintenance.|
+| |Cost|10|In this design there is less use of electronic devices which are costly.|
 | |Portability|-4|Size of this model is large because of use of analog systems.|
 | |Ease of use|3|Working manually requires greater work hence it is difficult to do.|
 |2|Efficient working|9|Use of mobile phone which is more efficient.|
-| |Cost|-8|use of electronic devices which are costly.|
-| |Portability|8|Components used are smaller.|
+| |Cost|-5|use of electronic devices which are costly.|
+| |Portability|4|Components used are smaller.|
 | |Ease of use|6|It is operated from mobile hence easy to use.|
 |3|Efficient working|9|Involvement of electronic devices.|
 | |Cost|-8|Vice assistant used is very costly.|
