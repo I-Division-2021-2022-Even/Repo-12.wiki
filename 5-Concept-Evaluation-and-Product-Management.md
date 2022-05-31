@@ -4,7 +4,7 @@ Pugh chart
 |Efficient working|9|-|++|+|Datum|
 |Cost|5|+|-|+|Datum|
 |Portability|4|0|+|--|Datum|
-|Ease of use|5|+|++|--|Datum|
+|Ease of use|5|-|++|--|Datum|
 |Maintenance|3|-|+|-|Datum| 
 |score+|-|10|35|14|0|
 |score-|-|12|-5|-21|0|
@@ -17,7 +17,7 @@ Pugh chart
 |1|Efficient working|-9|Requires greater maintenance.|
 | |Cost|5|In this design there is less use of electronic devices which are costly.|
 | |Portability|0|Size of this model is large because of use of analog systems.|
-| |Ease of use|5|Working manually requires greater work hence it is difficult to do.|
+| |Ease of use|-5|Working manually requires greater work hence it is difficult to do.|
 | |Maintenance|-3|As Mechanical components are used, it requires greater maintenance| 
 |2|Efficient working|18|Use of mobile phone which is more efficient.|
 | |Cost|-5|use of electronic devices which are costly.|
@@ -26,7 +26,7 @@ Pugh chart
 | |Maintenance|3|Electrical components don't require regular maintenance.| 
 |3|Efficient working|9|Involvement of electronic devices.|
 | |Cost|5|Voice assistant used is very costly.|
-| |Portability|-8|Requires a smaller area as the components used are compact.|
+| |Portability|-8|Difficult to carry.|
 | |Ease of use|-10|Its hard to integrate voice assistant and machine.|
 | |Maintenance|-3|Usage of voice assistant, becomes hard to setup and maintain.| 
 # 5.2 Selected design
