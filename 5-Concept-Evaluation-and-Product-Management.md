@@ -47,27 +47,27 @@ Pugh chart
 Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
 -- | -- | -- | --
 Energy | - | - | -
-Data | + | - | +
+Data | yes | - | yes
 Material | - | - | -
 
 
 Subsystem 2 | Subsystem 1 | system 3 | system 4
 -- | -- | -- | --
 Energy | - | - | -
-Data | + | + | +
+Data | yes| yes | yes
 Material | - | - | -
 
 
 Subsystem 3 | Subsystem 1 | system 2 | Subsystem 4
 -- | -- | -- | --
 Energy | - | - | -
-Data | - | + | -
+Data | - | yes| -
 Material | - | - | -
 
 
 Subsystem 4 | Subsystem 1 | system 2 | Subsystem 3
 -- | -- | -- | --
 Energy | - | - | -
-Data | + | + | -
+Data | yes | yes | -
 Material | - | - | -
 
