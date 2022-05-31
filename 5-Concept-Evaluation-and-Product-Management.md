@@ -26,6 +26,7 @@ Pugh chart
 | |Portability|8|Components used are smaller.|
 | |Ease of use|6|It is operated from mobile hence easy to use.|
 # 5.2 Selected design
+![IMG-20220530-WA0003](https://user-images.githubusercontent.com/105447434/171093966-66b1ed7f-5b09-4bb9-87c3-da52f6d4354e.jpg)
 
 
 # 5.3 Product architecture
