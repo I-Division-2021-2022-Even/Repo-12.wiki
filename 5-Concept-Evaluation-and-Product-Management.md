@@ -27,7 +27,7 @@ Pugh chart
 |3|Efficient working|9|Involvement of electronic devices.|
 | |Cost|5|Voice assistant used is very costly.|
 | |Portability|-8|Requires a smaller area as the components used are compact.|
-| |Ease of use|-10|Very easy to use since it requires less mechanical effort.|
+| |Ease of use|-10|Its hard to integrate voice assistant and machine.|
 | |Maintenance|-3|Usage of voice assistant, becomes hard to setup and maintain.| 
 # 5.2 Selected design
 ![IMG-20220530-WA0003](https://user-images.githubusercontent.com/105447434/171093966-66b1ed7f-5b09-4bb9-87c3-da52f6d4354e.jpg)
