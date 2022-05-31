@@ -30,12 +30,12 @@ Pugh chart
 ![IMG-20220530-WA0003](https://user-images.githubusercontent.com/105447434/171093966-66b1ed7f-5b09-4bb9-87c3-da52f6d4354e.jpg)
 
 
-# 5.3 Product architecture
-# 5.4 Function clustering
+# 5.2 Product architecture
+# i) Function clustering
 ![WhatsApp Image 2022-05-31 at 1 16 08 PM (1)](https://user-images.githubusercontent.com/105447434/171121113-02df4975-797d-4612-9ac0-c0c513e54cca.jpeg)
 
 
-# 5.5 Interactions between subsystems
+# ii) Interactions between subsystems
 ##  The identified subsystems are:
 #### 1.Slinder crank mechanism.
 ### 2.Screw mechanism.
