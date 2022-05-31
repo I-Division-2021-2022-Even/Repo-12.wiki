@@ -34,3 +34,8 @@ Pugh chart
 ![IMG_20220531_101942](https://user-images.githubusercontent.com/105447434/171095177-1da8be5a-d1c6-4954-b5b4-458968b66cd9.jpg)
 
 # 5.5 Interactions between subsystems
+##  The identified subsystems are:
+#### 1.Settinfg the alarm.
+### 2.Display of alarm.
+ ### 3.Sensing unit.
+### 4.Casing.
