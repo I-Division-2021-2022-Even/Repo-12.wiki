@@ -16,16 +16,19 @@ Pugh chart
 |-------------|---------|-----------|-------------|
 |1|Efficient working|-9|Requires greater maintenance.|
 | |Cost|5|In this design there is less use of electronic devices which are costly.|
-| |Portability|-4|Size of this model is large because of use of analog systems.|
-| |Ease of use|3|Working manually requires greater work hence it is difficult to do.|
-|2|Efficient working|9|Use of mobile phone which is more efficient.|
+| |Portability|0|Size of this model is large because of use of analog systems.|
+| |Ease of use|5|Working manually requires greater work hence it is difficult to do.|
+| |Maintenance|-3|As Mechanical components are used, it requires greater maintenance| 
+|2|Efficient working|18|Use of mobile phone which is more efficient.|
 | |Cost|-5|use of electronic devices which are costly.|
 | |Portability|4|Components used are smaller.|
-| |Ease of use|6|It is operated from mobile hence easy to use.|
+| |Ease of use|10|Basic push buttons are used to set alarm, hence it becomes easy to use.|
+| |Maintenance|3|Electrical components don't require regular maintenance.| 
 |3|Efficient working|9|Involvement of electronic devices.|
-| |Cost|-8|Vice assistant used is very costly.|
-| |Portability|4|Requires a smaller area as the components used are compact.|
-| |Ease of use|6|Very easy to use since it requires less mechanical effort.|
+| |Cost|5|Voice assistant used is very costly.|
+| |Portability|-8|Requires a smaller area as the components used are compact.|
+| |Ease of use|-10|Very easy to use since it requires less mechanical effort.|
+| |Maintenance|-3|Usage of voice assistant, becomes hard to setup and maintain.| 
 # 5.2 Selected design
 ![IMG-20220530-WA0003](https://user-images.githubusercontent.com/105447434/171093966-66b1ed7f-5b09-4bb9-87c3-da52f6d4354e.jpg)
 
