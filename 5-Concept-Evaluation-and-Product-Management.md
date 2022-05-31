@@ -31,7 +31,8 @@ Pugh chart
 
 # 5.3 Product architecture
 # 5.4 Function clustering
-![IMG_20220531_101942](https://user-images.githubusercontent.com/105447434/171095177-1da8be5a-d1c6-4954-b5b4-458968b66cd9.jpg)
+![WhatsApp Image 2022-05-31 at 1 16 08 PM (1)](https://user-images.githubusercontent.com/105447434/171121113-02df4975-797d-4612-9ac0-c0c513e54cca.jpeg)
+
 
 # 5.5 Interactions between subsystems
 ##  The identified subsystems are:
