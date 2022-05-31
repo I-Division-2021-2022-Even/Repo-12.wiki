@@ -30,11 +30,13 @@ Pugh chart
 | |Ease of use|-10|Its hard to integrate voice assistant and machine.|
 | |Maintenance|-3|Usage of voice assistant, becomes hard to setup and maintain.| 
 # 5.2 Selected design
-![IMG-20220530-WA0003](https://user-images.githubusercontent.com/105447434/171093966-66b1ed7f-5b09-4bb9-87c3-da52f6d4354e.jpg)
 
+![IMG-20220531-WA0063](https://user-images.githubusercontent.com/105447434/171202842-facb7903-5c6a-4488-82bd-133889b557a1.jpg)
 
 # 5.2 Product architecture
 # i) Function clustering
+
+
 ![WhatsApp Image 2022-05-31 at 1 16 08 PM (1)](https://user-images.githubusercontent.com/105447434/171121113-02df4975-797d-4612-9ac0-c0c513e54cca.jpeg)
 
 
