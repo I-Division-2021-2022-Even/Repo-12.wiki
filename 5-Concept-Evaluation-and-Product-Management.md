@@ -1,14 +1,14 @@
 Pugh chart
 |Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
 |---------|---------|--------|--------|--------|--------|
-|Efficient working|9|-|-|+|Datum|
+|Efficient working|9|-|++|+|Datum|
 |Cost|5|+|-|+|Datum|
 |Portability|4|0|+|--|Datum|
 |Ease of use|5|+|++|--|Datum|
 |Maintenance|3|-|+|-|Datum| 
-|score+|-|13|25|23|0|
-|score-|-|22|5|5|0|
-|Total|-|-9|20|18|0|
+|score+|-|10|35|14|0|
+|score-|-|12|-5|-21|0|
+|Total|-|-2|30|-7|0|
 
 
 # 5.1 Justification for score given
