@@ -14,8 +14,8 @@ Pugh chart
 # 5.1 Justification for score given
 |Design Number|Objective|Score Given|Justification|
 |-------------|---------|-----------|-------------|
-|1|Efficient working|-18|Requires greater maintenance.|
-| |Cost|10|In this design there is less use of electronic devices which are costly.|
+|1|Efficient working|-9|Requires greater maintenance.|
+| |Cost|5|In this design there is less use of electronic devices which are costly.|
 | |Portability|-4|Size of this model is large because of use of analog systems.|
 | |Ease of use|3|Working manually requires greater work hence it is difficult to do.|
 |2|Efficient working|9|Use of mobile phone which is more efficient.|
