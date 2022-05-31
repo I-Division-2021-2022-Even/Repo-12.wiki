@@ -37,7 +37,37 @@ Pugh chart
 
 # 5.5 Interactions between subsystems
 ##  The identified subsystems are:
-#### 1.Settinfg the alarm.
-### 2.Display of alarm.
- ### 3.Sensing unit.
+#### 1.Slinder crank mechanism.
+### 2.Screw mechanism.
+ ### 3.Buzzer.
 ### 4.Casing.
+
+# Interaction details
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+-- | -- | -- | --
+Energy | - | - | -
+Data | + | - | +
+Material | - | - | -
+
+
+Subsystem 2 | Subsystem 1 | system 3 | system 4
+-- | -- | -- | --
+Energy | - | - | -
+Data | + | + | +
+Material | - | - | -
+
+
+Subsystem 3 | Subsystem 1 | system 2 | Subsystem 4
+-- | -- | -- | --
+Energy | - | - | -
+Data | - | + | -
+Material | - | - | -
+
+
+Subsystem 4 | Subsystem 1 | system 2 | Subsystem 3
+-- | -- | -- | --
+Energy | - | - | -
+Data | + | + | -
+Material | - | - | -
+
