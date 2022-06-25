@@ -1,6 +1,6 @@
 ## FLOW CHART
 
-                                 ![flowchart 1](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
+![flowchart 1](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
 
 
 ![flowchart 2](https://user-images.githubusercontent.com/105161655/175769261-6f3dde6c-f636-4cc8-ae65-c05f5da7e33f.jpg)
