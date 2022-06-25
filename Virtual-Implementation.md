@@ -1,5 +1,7 @@
 ## BILL OF MATERIALS
-|
+| Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
+|-------|-----------|----------------------------------|---------------------|-----------|-------|
+|1|Aurdino mega 2560 board|
 
 ## FLOW CHART
 
