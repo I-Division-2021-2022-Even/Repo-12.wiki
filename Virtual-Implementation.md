@@ -1,11 +1,11 @@
 ## FLOW CHART
 
-#1
+
 ![flowchart 1](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
 
-#2
+
 ![flowchart 2](https://user-images.githubusercontent.com/105161655/175769261-6f3dde6c-f636-4cc8-ae65-c05f5da7e33f.jpg)
 
-#3
+
 ![flowchart 3](https://user-images.githubusercontent.com/105161655/175769275-36784206-e3b3-4be2-9882-117dd2fbff7c.jpg)
 
