@@ -1,7 +1,9 @@
 ## BILL OF MATERIALS
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
-|1|Aurdino mega 2560 board|
+|1|Aurdino mega 2560 board| |It is used to control the system|1|₹1400|
+|2|Jumper wires|lead-free tin-plated annealed copper|20|
+
 
 ## FLOW CHART
 
