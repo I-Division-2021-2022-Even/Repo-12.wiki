@@ -7,9 +7,9 @@
 |4|LCD display|semiconductor|To display|1|Rs.395|
 |5|4*4 Matrix 16 push buttons keyboard  module|Thin flexible membrane and stainless steel|To stop the process|1|Rs.99|
 |6|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|1|Rs.69|
-|7|DC motor|Cast iron or steel|To tilt the container and to pour water|2|Rs.157|
+|7|DC motor|Cast iron or steel|To tilt the container|1|Rs.157|
 |8|Acrylic sheet|Polymethyl Methacrylate
-
+|9|Servo motor|-|To fill the container|1|Rs.97|
 
 
 
