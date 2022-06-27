@@ -41,6 +41,17 @@
 |11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
 
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
+Motor selection for pushing and pulling the ball cock. 
+Servo motor is used. 
+
+
+Motor for tilting the container:
+DC motor is used. 
+Volume of small container=116.4 cm3. 
+Density of acrylic sheet=1.18 g/cm3.
+Mass=137.352 g. 
+Torque=0.686 kg-cm. 
+Therefore, 500 rpm dc motor should be used. 
 
 
 ## 6.6 3D MODEL
