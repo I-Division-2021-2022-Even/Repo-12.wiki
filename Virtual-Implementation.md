@@ -4,6 +4,10 @@
 |1|Aurdino mega 2560 board| |It is used to control the system|1|₹1400|
 |2|Jumper wires|lead-free tin-plated annealed copper|used for connection|20|Rs.50|
 |3|Water level depth detection sensor|Stainless steel|To sense the water level|1|Rs.39|
+|4|LCD display|semiconductor|To display|1|Rs.395|
+|5|4*4 Matrix 16 push buttons keyboard  module|Thin flexible membrane and stainless steel|1|Rs.99|
+|6|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|1|Rs.69|
+|7|DC motor|Cast iron or steel|To tilt the container and to pour water|2|Rs.157|
 
 
 
