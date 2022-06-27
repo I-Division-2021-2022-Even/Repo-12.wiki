@@ -2,7 +2,9 @@
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
 |1|Aurdino mega 2560 board| |It is used to control the system|1|₹1400|
-|2|Jumper wires|lead-free tin-plated annealed copper|20|
+|2|Jumper wires|lead-free tin-plated annealed copper|used for connection|20|Rs.50|
+|3|Water level depth detection sensor|Stainless steel|To sense the water level|1|Rs.39|
+
 
 
 ## FLOW CHART
