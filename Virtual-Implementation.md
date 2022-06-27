@@ -28,7 +28,7 @@
 ## 6.4 BILL OF MATERIALS
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
-|1|Aurdino mega 2560 board| |It is used to control the system|1|₹1400|
+|1|Arduino mega 2560 board| |It is used to control the system|1|₹1400|
 |2|Jumper wires|lead-free tin-plated annealed copper|used for connection|20|Rs.50|
 |3|Water level depth detection sensor|Stainless steel|To sense the water level|1|Rs.39|
 |4|LCD display|semiconductor|To display|1|Rs.395|
@@ -37,8 +37,11 @@
 |7|DC motor|Cast iron or steel|To tilt the container|1|Rs.157|
 |8|Acrylic sheet|Polymethyl Methacrylate
 |9|Servo motor|-|To fill the container|1|Rs.97|
+|10|Breadboard||To make connections|1|Rs.60|
+|11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
 
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
+
 
 ## 6.6 3D MODEL
 [TEAM 12 MODEL 3D.zip](https://github.com/I-Division-2021-2022-Even/Repo-12/files/8994554/TEAM.12.MODEL.3D.zip)
