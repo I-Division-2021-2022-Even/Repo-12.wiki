@@ -15,15 +15,14 @@
 ##6.2 CIRCUIT DIAGRAM
 
 ##6.3 FLOW CHART
+![flowchart 1](https://user-images.githubusercontent.com/105161655/175769275-36784206-e3b3-4be2-9882-117dd2fbff7c.jpg)
+
+![flowchart 3](https://user-images.githubusercontent.com/105161655/175769261-6f3dde6c-f636-4cc8-ae65-c05f5da7e33f.jpg)
+
+![flowchart 2](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
 
 
-![flowchart 1](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
 
-
-![flowchart 2](https://user-images.githubusercontent.com/105161655/175769261-6f3dde6c-f636-4cc8-ae65-c05f5da7e33f.jpg)
-
-
-![flowchart 3](https://user-images.githubusercontent.com/105161655/175769275-36784206-e3b3-4be2-9882-117dd2fbff7c.jpg)
 
 ## 6.4 BILL OF MATERIALS
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
