@@ -1,4 +1,31 @@
-## BILL OF MATERIALS
+## 6.1 3D MODELLING
+
+### 3D MODELLING OF EACH SUBSYSYTEM
+![large container](https://user-images.githubusercontent.com/105438777/176002807-ecc23288-2fa2-4e73-bbc1-bc8031a4029b.png)
+![mini box](https://user-images.githubusercontent.com/105438777/176003075-366414f9-81cc-41c4-bb3c-adbca52364d0.png)
+![pulley](https://user-images.githubusercontent.com/105438777/176003108-31f80ac5-daea-48c1-aa3c-9df99bb8103b.png)
+
+
+![slider crank](https://user-images.githubusercontent.com/105438777/176002931-239255e0-1293-46a0-b4e2-13a88287238f.png)
+
+### ASSEMBLY OF ENTIRE SUBSYSYTEM
+
+![view 2](https://user-images.githubusercontent.com/105438777/176003450-bf16b70c-e470-41d0-af20-5f55eea08720.png)
+
+##6.2 CIRCUIT DIAGRAM
+
+##6.3 FLOW CHART
+
+
+![flowchart 1](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
+
+
+![flowchart 2](https://user-images.githubusercontent.com/105161655/175769261-6f3dde6c-f636-4cc8-ae65-c05f5da7e33f.jpg)
+
+
+![flowchart 3](https://user-images.githubusercontent.com/105161655/175769275-36784206-e3b3-4be2-9882-117dd2fbff7c.jpg)
+
+## 6.4 BILL OF MATERIALS
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
 |1|Aurdino mega 2560 board| |It is used to control the system|1|₹1400|
@@ -13,14 +40,4 @@
 
 
 
-## FLOW CHART
-
-
-![flowchart 1](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
-
-
-![flowchart 2](https://user-images.githubusercontent.com/105161655/175769261-6f3dde6c-f636-4cc8-ae65-c05f5da7e33f.jpg)
-
-
-![flowchart 3](https://user-images.githubusercontent.com/105161655/175769275-36784206-e3b3-4be2-9882-117dd2fbff7c.jpg)
 
