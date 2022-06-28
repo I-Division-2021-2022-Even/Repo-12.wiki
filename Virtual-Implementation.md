@@ -45,23 +45,23 @@
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 ### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
 Servo motor is used. 
-Volume of side part=9.6774 cm3
+Volume of side part=9.6774 cm3.
 
 
-Volume of lower part=0.7258 cm3
+Volume of lower part=0.7258 cm3.
 
-Total volume=39.4354 cm3
+Total volume=39.4354 cm3.
 
-Mass=54.4354 g
+Mass=54.4354 g.
 
-Force(ignoring value of g) =54.4354
-Torque=1.3822Kg-cm
+Force(ignoring value of g) =54.4354.
+Torque=1.3822Kg-cm.
 
-Factor of safety=1.5
+Factor of safety=1.5.
 
-Torque=2.0733 kg-cm
+Torque=2.0733 kg-cm.
 
-Tower pro MG995 is enough
+Therefore Tower pro MG995 motor is enough.
 
 ### 6.5.2 Motor for tilting the container:
 
@@ -69,14 +69,14 @@ Volume of small container=116.4 cm3.
 Density of acrylic sheet=1.18 g/cm3.
 Mass=137.352 g. 
 
-Force(ignoring g) =137.352
+Force(ignoring g) =137.352.
 
 
 Torque=0.686 kg-cm.
 
 Factor of safety=1.5
 
-Torque=1.029 kg-cm
+Torque=1.029 kg-cm.
 
 Therefore, 60 rpm motor is enough. 
 
