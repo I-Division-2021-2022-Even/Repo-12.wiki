@@ -72,7 +72,7 @@
 |10|Breadboard||To make connections|1|Rs.60|
 |11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
 |12|Resistor (10kohm) |||4|To lower the current flow |Rs.8
-|13|Push buttons|||4|To
+|13|Push buttons|||4|For setting|Rs.48|
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 ### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
 Servo motor is used. 
