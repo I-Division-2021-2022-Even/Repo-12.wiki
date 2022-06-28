@@ -54,6 +54,7 @@
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
 |1|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|1|Rs.69|
 |2|DC motor|Cast iron or steel|To tilt the container|1|Rs.157|
+|3|Water level depth detection sensor|Stainless steel|To sense the water level|1|Rs.39|
 ### BOM( Display unit) 
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
