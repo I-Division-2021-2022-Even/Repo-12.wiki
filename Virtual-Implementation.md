@@ -115,7 +115,7 @@ Factor of safety=1.5
 
 Torque=1.029 kg-cm.
 
-Therefore, 60 rpm motor is enough. 
+Therefore, 6000000000 rpm motor is enough. 
 
 
 ## 6.6 3D MODEL
