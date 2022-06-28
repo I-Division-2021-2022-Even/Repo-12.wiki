@@ -46,7 +46,7 @@
 ### BOM ( Water filling unit ) 
  Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
-|1|Servo motor||To control the water flow|1|Rs.97|
+|1|DC motor|Cast iron or steel|To tilt the container|1|Rs.157|
 |2|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|1|Rs.69|
 |3|Ball cock|Plastic|To control the water flow |1|Rs.120|
 ### BOM (Pouring unit) 
@@ -71,13 +71,13 @@
 |4|LCD display|semiconductor|To display|1|Rs.395|
 |5|4*4 Matrix 16 push buttons keyboard  module|Thin flexible membrane and stainless steel|To stop the process|1|Rs.99|
 |6|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|2|Rs.69|
-|7|DC motor|Cast iron or steel|To tilt the container|1|Rs.157|
+|7|DC motor|Cast iron or steel|To tilt the container|2|Rs.157|
 |8|Acrylic sheet|Polymethyl Methacrylate|To make outer covering|
-|9|Servo motor|-|To fill the container|1|Rs.97|
-|10|Breadboard||To make connections|1|Rs.60|
-|11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
-|12|Resistor (10kohm) ||To lower the current flow|4 |Rs.8
-|13|Push buttons||For setting|4|Rs.48|
+
+|9|Breadboard||To make connections|1|Rs.60|
+|10|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
+|11|Resistor (10kohm) ||To lower the current flow|4 |Rs.8
+|12|Push buttons||For setting|4|Rs.48|
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 ### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
 Servo motor is used. 
