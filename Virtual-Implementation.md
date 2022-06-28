@@ -16,10 +16,12 @@
 
 ### DC MOTOR SUBSYSTEM
 <img width="1290" alt="Screenshot 2022-06-26 at 10 40 32 PM" src="https://user-images.githubusercontent.com/105427406/176126875-72644c41-8972-45a1-b619-32fd7d799abb.png">
+
 ### DISPLAY AND SOUND SUBSYSTEM WITH RTC MODULE
 <img width="900" alt="Screenshot 2022-06-28 at 12 43 33 PM" src="https://user-images.githubusercontent.com/105427406/176127158-ac09a3d0-be46-4c73-a5ef-9b1a79ece9a9.png">
-## INTEGRATION OF ALL SUBSYSTEM
-<img width="898" alt="Screenshot 2022-06-28 at 1 38 07 PM" src="https://user-images.githubusercontent.com/105427406/176127878-ad9a86ea-f95e-4843-8f08-1e05dfdcd5dd.png">
+
+## INTEGRATION OF ALL SUBSYSTEM (WITH WATER LEVEL SENSOR AND KEYPAD MATRIX)
+<img width="899" alt="Screenshot 2022-06-28 at 1 52 54 PM" src="https://user-images.githubusercontent.com/105427406/176131119-55efe6ec-d3e2-4e60-a16f-6ad89a86965f.png">
 
 
 
@@ -72,7 +74,7 @@
 |10|Breadboard||To make connections|1|Rs.60|
 |11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
 |12|Resistor (10kohm) |||4|To lower the current flow |Rs.8
-|13|Push buttons|||4|For setting|Rs.48|
+|13|Push buttons|||4|To
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 ### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
 Servo motor is used. 
@@ -114,6 +116,5 @@ Therefore, 60 rpm motor is enough.
 
 ## 6.6 3D MODEL
 [TEAM 12 MODEL 3D.zip](https://github.com/I-Division-2021-2022-Even/Repo-12/files/8994554/TEAM.12.MODEL.3D.zip)
-
 
 
