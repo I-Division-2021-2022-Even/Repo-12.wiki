@@ -58,9 +58,11 @@ Torque=1.3822Kg-cm
 
 Factor of safety=1.5
 
-Torque=2.487 kg-cm
+Torque=2.0733 kg-cm
 
-6.5.2 Motor for tilting the container:
+
+
+### 6.5.2 Motor for tilting the container:
 
 Volume of small container=116.4 cm3. 
 Density of acrylic sheet=1.18 g/cm3.
