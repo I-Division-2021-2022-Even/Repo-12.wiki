@@ -97,7 +97,7 @@ Factor of safety=1.5.
 
 Torque=2.0733 kg-cm.
 
-Therefore Tower pro MG995 motor is enough.
+Therefore 60 rpm motor is enough.
 
 ### 6.5.2 Motor for tilting the container:
 
