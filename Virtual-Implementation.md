@@ -42,7 +42,20 @@
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 Motor selection for pushing and pulling the ball cock. 
 Servo motor is used. 
+Volume of side part=9.6774 cm3
 
+
+Volume of lower part=0.7258 cm3
+
+Total volume=39.4354 cm3
+
+Mass=54.4354 g
+
+Torque=1.3822Kg-cm
+
+Factor of safety=1.5
+
+Torque=2.487 kg-cm
 
 Motor for tilting the container:
 DC motor is used. 
@@ -50,7 +63,9 @@ Volume of small container=116.4 cm3.
 Density of acrylic sheet=1.18 g/cm3.
 Mass=137.352 g. 
 Torque=0.686 kg-cm. 
-Therefore, 500 rpm dc motor should be used. 
+Factor of safety=1.5
+Torque=1.029 kg-cm
+Therefore, 300 rpm dc motor should be used. 
 
 
 ## 6.6 3D MODEL
