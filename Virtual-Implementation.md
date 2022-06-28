@@ -61,7 +61,7 @@
 |1|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
 |2|LCD display|semiconductor|To display|1|Rs.395|
 |3|4*4 Matrix 16 push buttons keyboard  module|Thin flexible membrane and stainless steel|To stop the process|1|Rs.99|
-13|PCB mounted active buzzer module||To produce sound|1|Rs.49|
+|3|PCB mounted active buzzer module||To produce sound|1|Rs.49|
 
 ### Bill of materials
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
