@@ -79,9 +79,9 @@
 |11|Resistor (10kohm) ||To lower the current flow|4 |Rs.8
 |12|Push buttons||For setting|4|Rs.48|
 |13|PCB mounted active buzzer module||To produce sound|1|Rs.49|
+|14|LED|||
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 ### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
-Servo motor is used. 
 Volume of side part=9.6774 cm3.
 
 
