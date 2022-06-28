@@ -73,11 +73,11 @@
 |6|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|2|Rs.69|
 |7|DC motor|Cast iron or steel|To tilt the container|2|Rs.157|
 |8|Acrylic sheet|Polymethyl Methacrylate|To make outer covering|
-
 |9|Breadboard||To make connections|1|Rs.60|
 |10|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
 |11|Resistor (10kohm) ||To lower the current flow|4 |Rs.8
 |12|Push buttons||For setting|4|Rs.48|
+|13|PCB mounted active buzzer module||To produce sound|1|Rs.49|
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 ### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
 Servo motor is used. 
