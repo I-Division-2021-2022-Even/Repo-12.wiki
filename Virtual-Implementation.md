@@ -60,7 +60,7 @@ Factor of safety=1.5
 
 Torque=2.0733 kg-cm
 
-
+Tower pro MG995 is enough
 
 ### 6.5.2 Motor for tilting the container:
 
