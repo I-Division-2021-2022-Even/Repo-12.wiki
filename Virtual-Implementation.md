@@ -12,9 +12,19 @@
 
 ![view 2](https://user-images.githubusercontent.com/105438777/176003450-bf16b70c-e470-41d0-af20-5f55eea08720.png)
 
-##6.2 CIRCUIT DIAGRAM
+## 6.2 CIRCUIT DIAGRAM
 
-##6.3 FLOW CHART
+### DC MOTOR SUBSYSTEM
+<img width="1290" alt="Screenshot 2022-06-26 at 10 40 32 PM" src="https://user-images.githubusercontent.com/105427406/176126875-72644c41-8972-45a1-b619-32fd7d799abb.png">
+### DISPLAY AND SOUND SUBSYSTEM WITH RTC MODULE
+<img width="900" alt="Screenshot 2022-06-28 at 12 43 33 PM" src="https://user-images.githubusercontent.com/105427406/176127158-ac09a3d0-be46-4c73-a5ef-9b1a79ece9a9.png">
+## INTEGRATION OF ALL SUBSYSTEM
+<img width="898" alt="Screenshot 2022-06-28 at 1 38 07 PM" src="https://user-images.githubusercontent.com/105427406/176127878-ad9a86ea-f95e-4843-8f08-1e05dfdcd5dd.png">
+
+
+
+
+## 6.3 FLOW CHART
 
 
 ![flowchart_2 28062022](https://user-images.githubusercontent.com/105161655/176112659-d4cdeae5-f9c8-4f8a-ae2c-0b755c01c3cd.jpg)
