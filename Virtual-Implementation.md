@@ -28,14 +28,16 @@
 
 ## 6.3 FLOW CHART
 
+![flowchart 2](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
+
+![flowchart_3 28062022](https://user-images.githubusercontent.com/105161655/176112667-7b9e4fac-6202-4a2c-9ef5-dbbd45c28a95.jpg)
 
 ![flowchart_2 28062022](https://user-images.githubusercontent.com/105161655/176112659-d4cdeae5-f9c8-4f8a-ae2c-0b755c01c3cd.jpg)
 
 
-![flowchart_3 28062022](https://user-images.githubusercontent.com/105161655/176112667-7b9e4fac-6202-4a2c-9ef5-dbbd45c28a95.jpg)
 
 
-![flowchart 2](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
+
 
 
 
