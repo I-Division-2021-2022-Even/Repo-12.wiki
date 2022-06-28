@@ -47,7 +47,7 @@
 |2|LCD display|semiconductor|To display|1|Rs.395|
 |3|4*4 Matrix 16 push buttons keyboard  module|Thin flexible membrane and stainless steel|To stop the process|1|Rs.99|
 
-###Bill of materials
+### Bill of materials
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
 |1|Arduino mega 2560 board| |It is used to control the system|1|₹1400|
