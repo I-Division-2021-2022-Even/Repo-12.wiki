@@ -75,8 +75,8 @@
 |9|Servo motor|-|To fill the container|1|Rs.97|
 |10|Breadboard||To make connections|1|Rs.60|
 |11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
-|12|Resistor (10kohm) |||4|To lower the current flow |Rs.8
-|13|Push buttons|||4|To
+|12|Resistor (10kohm) ||To lower the current flow|4 |Rs.8
+|13|Push buttons||For setting|4|Rs.48|
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 ### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
 Servo motor is used. 
