@@ -16,15 +16,14 @@
 
 ##6.3 FLOW CHART
 
-<img width="449" alt="flowchart_2 28062022" src="https://user-images.githubusercontent.com/105161655/176110660-d838bfaa-4629-4028-aa22-17cbb5d997f9.png">
+
+![flowchart_2 28062022](https://user-images.githubusercontent.com/105161655/176112659-d4cdeae5-f9c8-4f8a-ae2c-0b755c01c3cd.jpg)
 
 
-
-<img width="375" alt="flowchart_3 28062022" src="https://user-images.githubusercontent.com/105161655/176110685-0cf4e092-4b84-4765-bded-1c063ac5ce3e.png">
+![flowchart_3 28062022](https://user-images.githubusercontent.com/105161655/176112667-7b9e4fac-6202-4a2c-9ef5-dbbd45c28a95.jpg)
 
 
 ![flowchart 2](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
-
 
 
 
