@@ -24,7 +24,9 @@
 
 
 
-## 6.4 BILL OF MATERIALS
+## 6.4 BILL OF MATERIALS(BOM) 
+###BOM for pouring unit. 
+
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
 |1|Arduino mega 2560 board| |It is used to control the system|1|₹1400|
@@ -40,7 +42,7 @@
 |11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
 
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
-Motor selection for pushing and pulling the ball cock. 
+### 6.5.1 Motor sizing for pushing and pulling the ball cock. 
 Servo motor is used. 
 Volume of side part=9.6774 cm3
 
@@ -51,21 +53,29 @@ Total volume=39.4354 cm3
 
 Mass=54.4354 g
 
+Force(ignoring value of g) =54.4354
 Torque=1.3822Kg-cm
 
 Factor of safety=1.5
 
 Torque=2.487 kg-cm
 
-Motor for tilting the container:
-DC motor is used. 
+6.5.2 Motor for tilting the container:
+
 Volume of small container=116.4 cm3. 
 Density of acrylic sheet=1.18 g/cm3.
 Mass=137.352 g. 
-Torque=0.686 kg-cm. 
+
+Force(ignoring g) =137.352
+
+
+Torque=0.686 kg-cm.
+
 Factor of safety=1.5
+
 Torque=1.029 kg-cm
-Therefore, 300 rpm dc motor should be used. 
+
+Therefore, 60 rpm motor is enough. 
 
 
 ## 6.6 3D MODEL
