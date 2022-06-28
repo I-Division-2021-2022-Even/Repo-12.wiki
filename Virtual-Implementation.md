@@ -72,7 +72,7 @@
 |5|4*4 Matrix 16 push buttons keyboard  module|Thin flexible membrane and stainless steel|To stop the process|1|Rs.99|
 |6|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|2|Rs.69|
 |7|DC motor|Cast iron or steel|To tilt the container|1|Rs.157|
-|8|Acrylic sheet|Polymethyl Methacrylate
+|8|Acrylic sheet|Polymethyl Methacrylate|To make outer covering|
 |9|Servo motor|-|To fill the container|1|Rs.97|
 |10|Breadboard||To make connections|1|Rs.60|
 |11|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
