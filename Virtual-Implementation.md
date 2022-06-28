@@ -29,10 +29,18 @@
 
 ## 6.4 BILL OF MATERIALS(BOM) 
 
-### BOM ( pouring unit ) 
+### BOM ( Water filling unit ) 
  Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
 |1|Servo motor||To control the water flow|1|Rs.97|
+|2|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|1|Rs.69|
+|3|Ball cock|Plastic|To control the water flow |1|Rs.120|
+### BOM (Pouring unit) 
+| Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
+|-------|-----------|----------------------------------|---------------------|-----------|-------|
+|1|Pulley Wheel 6cm Dia. x 2cm Width|Pressed steel|To support the string|1|Rs.69|
+|2|DC motor|Cast iron or steel|To tilt the container|1|Rs.157|
+
 
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
