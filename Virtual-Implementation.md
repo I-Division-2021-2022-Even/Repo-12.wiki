@@ -15,9 +15,11 @@
 ##6.2 CIRCUIT DIAGRAM
 
 ##6.3 FLOW CHART
-![flowchart 1](https://user-images.githubusercontent.com/105161655/175769275-36784206-e3b3-4be2-9882-117dd2fbff7c.jpg)
 
-![flowchart 3](https://user-images.githubusercontent.com/105161655/175769261-6f3dde6c-f636-4cc8-ae65-c05f5da7e33f.jpg)
+<img width="449" alt="flowchart_2 28062022" src="https://user-images.githubusercontent.com/105161655/176110660-d838bfaa-4629-4028-aa22-17cbb5d997f9.png">
+
+<img width="375" alt="flowchart_3 28062022" src="https://user-images.githubusercontent.com/105161655/176110685-0cf4e092-4b84-4765-bded-1c063ac5ce3e.png">
+
 
 ![flowchart 2](https://user-images.githubusercontent.com/105161655/175769258-265a3c94-575d-44b8-85ca-348d957c4b89.jpg)
 
