@@ -29,7 +29,10 @@
 
 ## 6.4 BILL OF MATERIALS(BOM) 
 
-
+### BOM ( pouring unit ) 
+ Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
+|-------|-----------|----------------------------------|---------------------|-----------|-------|
+|1|Servo motor||To control the water flow|1|Rs.97|
 
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
