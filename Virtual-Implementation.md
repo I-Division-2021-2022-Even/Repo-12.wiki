@@ -1,7 +1,7 @@
 ## 6.1 3D MODELLING
 
 ### 3D MODELLING OF EACH SUBSYSYTEM
-![large container](https://user-images.githubusercontent.com/105438777/176002807-ecc23288-2fa2-4e73-bbc1-bc8031a4029b.png)
+![Large container](https://user-images.githubusercontent.com/105161655/176419336-6523d780-2a8f-4590-8570-d864a4e0ae1a.jpeg)
 ![mini box](https://user-images.githubusercontent.com/105438777/176003075-366414f9-81cc-41c4-bb3c-adbca52364d0.png)
 ![pulley](https://user-images.githubusercontent.com/105438777/176003108-31f80ac5-daea-48c1-aa3c-9df99bb8103b.png)
 
@@ -9,8 +9,8 @@
 ![slider crank](https://user-images.githubusercontent.com/105438777/176002931-239255e0-1293-46a0-b4e2-13a88287238f.png)
 
 ### ASSEMBLY OF ENTIRE SUBSYSYTEM
+![WhatsApp Image 2022-06-29 at 4 13 47 PM (1)](https://user-images.githubusercontent.com/105161655/176419808-3342a4c4-12d5-4679-bf80-514e6e39a25a.jpeg)
 
-![view 2](https://user-images.githubusercontent.com/105438777/176003450-bf16b70c-e470-41d0-af20-5f55eea08720.png)
 
 ## 6.2 CIRCUIT DIAGRAM
 
