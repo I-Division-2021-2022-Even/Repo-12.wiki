@@ -32,10 +32,13 @@
 
 
 
+![flowchart3 29062022](https://user-images.githubusercontent.com/105161655/176348767-819d9b8c-8ba7-45ca-b9d1-9e5fbe66a713.jpg)
 
-<img width="463" alt="flowchart2 29062022" src="https://user-images.githubusercontent.com/105161655/176348544-d191a5d9-b560-46a4-a5f8-42fd6291919e.png">
-<img width="421" alt="flowchart3 29062022" src="https://user-images.githubusercontent.com/105161655/176348547-3f872193-deb6-43ce-a488-169f3e30d298.png">
-<img width="158" alt="flowchart1 29062022" src="https://user-images.githubusercontent.com/105161655/176348549-90606a31-e0d0-4c55-8519-df2675238dd4.png">
+![flowchart2 29062022](https://user-images.githubusercontent.com/105161655/176348771-3720dd26-adb0-42c0-8a1a-f1192ac547f1.jpg)
+
+![flowchart1 29062022](https://user-images.githubusercontent.com/105161655/176348773-a15ab5f7-e629-4dce-9024-26b596ca15e7.jpg)
+
+
 
 
 
