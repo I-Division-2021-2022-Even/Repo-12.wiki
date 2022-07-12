@@ -100,8 +100,8 @@ Factor of safety=1.5.
 
 Torque=2.0733 kg-cm.
 
-Therefore 60 rpm motor is enough.
-
+Therefore 60 rpm dc motor is enough.
+A 12v adaptor is needed.
 ### 6.5.2 Motor for tilting the container:
 
 Volume of small container=116.4 cm3. 
@@ -117,8 +117,8 @@ Factor of safety=1.5
 
 Torque=1.029 kg-cm.
 
-Therefore, 60 rpm motor is enough. 
-
+Therefore, 60 rpm dc motor is enough. 
+A 12v adaptor is needed.
 
 ## 6.6 3D MODEL
 [TEAM 12 MODEL 3D.zip](https://github.com/I-Division-2021-2022-Even/Repo-12/files/8994554/TEAM.12.MODEL.3D.zip)
