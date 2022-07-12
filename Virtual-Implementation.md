@@ -61,7 +61,7 @@
 | Sl.NO | Part name | Material with which part is made | Description of part |  Quantity | Price |
 |-------|-----------|----------------------------------|---------------------|-----------|-------|
 |1|DS1307 Real time clock (RTC) Module||To set alarm and display time|1|Rs.200|
-|2|LCD display|semiconductor|To display|1|Rs.395|
+|2|LCD display(16*2)|semiconductor|To display|1|Rs.395|
 |3|4*4 Matrix 16 push buttons keyboard  module|Thin flexible membrane and stainless steel|To stop the process|1|Rs.99|
 |3|PCB mounted active buzzer module||To produce sound|1|Rs.49|
 
@@ -117,7 +117,7 @@ Factor of safety=1.5
 
 Torque=1.029 kg-cm.
 
-Therefore, 60 rpm dc motor is enough. 
+Therefore, 30 rpm dc motor is enough. 
 A 12v adaptor is needed.
 
 ## 6.6 3D MODEL
